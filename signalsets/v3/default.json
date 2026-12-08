@@ -194,6 +194,10 @@
     {"id": "AZERA_GDI_IT_B3", "path": "Engine", "fmt": {"bix": 384, "len": 16, "blsb": true, "max": 6553.5, "div": 10, "nullmax": 6553.5, "unit": "milliseconds" }, "name": "Gasoline direct injection time bank b, 3"},
     {"id": "AZERA_GDI_IT_B4", "path": "Engine", "fmt": {"bix": 400, "len": 16, "blsb": true, "max": 6553.5, "div": 10, "nullmax": 6553.5, "unit": "milliseconds" }, "name": "Gasoline direct injection time bank b, 4"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E006"}, "freq": 1,
+  "signals": [
+    {"id": "AZERA_FUEL_RAIL_LOW_P", "path": "Fuel", "fmt": {"bix": 352, "len": 16, "blsb": true, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Fuel rail low pressure"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E007"}, "freq": 30, "dbgfilter": { "to": 2022, "years": [2024], "from": 2026 },
   "signals": [
     {"id": "AZERA_FLI_INPUT",         "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,    "nullmax": 6553, "unit": "liters" }, "name": "Fuel level input",             "suggestedMetric": "fuelTankLevel"},
@@ -237,6 +241,10 @@
     {"id": "AZERA_EMISSION_RELEVANT_MISFIRES_TOTAL_ALL_CYLINDERS", "path": "Engine", "fmt": {"bix": 432, "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Emission relevant misfires total all cylinders"},
     {"id": "AZERA_CATALYST_DAMAGING_MISFIRES_TOTAL_ALL_CYLINDERS", "path": "Engine", "fmt": {"bix": 448, "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Catalyst damaging misfires total all cylinders"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E00E"}, "freq": 1,
+  "signals": [
+    {"id": "AZERA_ENG_RUNNING_TIME_TOT", "path": "Engine", "fmt": {"bix": 80, "len": 16, "blsb": true, "max": 393210, "mul": 6, "unit": "minutes" }, "name": "Engine running time total"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E021"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "AZERA_TB_PRES", "path": "Engine", "fmt": {"bix": 56,  "len": 16, "max": 543,                 "mul": 0.008291,                                   "unit": "kilopascal" }, "name": "Turbo boost pressure", "suggestedMetric": "absoluteBoostPressure"},
@@ -244,6 +252,11 @@
     {"id": "AZERA_WG_DUTY", "path": "Engine", "fmt": {"bix": 408, "len": 16, "max": 199,                 "mul": 0.00305176,                                 "unit": "percent"    }, "name": "Waste gate duty"},
     {"id": "AZERA_WG_POS",  "path": "Engine", "fmt": {"bix": 424, "len": 16, "max": 199.99, "min": -200, "mul": 0.00610352,  "sign": true, "nullmin": -200, "unit": "percent"    }, "name": "Waste gate position"},
     {"id": "AZERA_WG_SP",   "path": "Engine", "fmt": {"bix": 440, "len": 16, "max": 199.99, "min": -200, "mul": 0.00610352,  "sign": true, "nullmin": -200, "unit": "percent"    }, "name": "Waste gate set point"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED08"}, "freq": 5,
+  "signals": [
+    {"id": "AZERA_12V_BAT_V", "path": "Battery", "fmt": {"bix": 64, "len": 16, "blsb": true, "max": 71.53,                     "div": 1000, "add": 6,                   "unit": "volts" },                                 "name": "12V battery voltage"},
+    {"id": "AZERA_12V_BAT_T", "path": "Battery", "fmt": {"bix": 80, "len": 8,  "max": 143,   "min": -48,   "mul": 3, "div": 4, "add": -48,            "unit": "celsius" },              "name": "12V battery temperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "01A0"}, "freq": 0.25, "dbgfilter": { "to": 2021, "years": [2024], "from": 2027 },
   "signals": [
